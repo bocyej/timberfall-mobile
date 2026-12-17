@@ -4,6 +4,8 @@
 
 Current version: **v0.6.0** · Platform: HTML5 / WebGL (single file, works offline) · Target: entry-level Android phones
 
+Fully created with Claude Code (assets, engine, etc) to test its capabilities and limitations. Inspired by ads but with some of my own mechanics.
+
 <p>
 <img src="docs/screenshots/intro-1-flight.png" width="180" alt="Intro: the charter plane at sunset">
 <img src="docs/screenshots/play-3-walled-camp.png" width="180" alt="A walled camp with gates">
